@@ -1,0 +1,166 @@
+// All figures for NusaStats live here, embedded in the site itself: no fetch, no network.
+// Each indicator names its source and reference year so a visitor can check the figure.
+
+export const YEARS = [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024];
+
+export const INDICATORS = [
+  {
+    id: 'population',
+    name: 'Population',
+    unit: 'million people',
+    decimals: 1,
+    source: 'BPS mid-year estimate, 2024',
+    blurb: 'Indonesia is the fourth most populous country in the world. Growth has slowed to about 0.8% a year as fertility falls toward replacement level.',
+    series: [255.5, 258.7, 261.9, 264.2, 266.9, 270.2, 272.7, 275.8, 278.7, 283.5],
+  },
+  {
+    id: 'gdp-growth',
+    name: 'Real GDP growth',
+    unit: '% per year',
+    decimals: 2,
+    source: 'BPS national accounts, 2024',
+    blurb: 'The economy grew 5.03% in 2024. The 2020 contraction was the first since the Asian financial crisis; growth has held near 5% since 2022.',
+    series: [4.88, 5.03, 5.07, 5.17, 5.02, -2.07, 3.7, 5.31, 5.05, 5.03],
+  },
+  {
+    id: 'gdp-per-capita',
+    name: 'GDP per capita',
+    unit: 'US$ per person',
+    decimals: 0,
+    source: 'BPS national accounts, 2024',
+    blurb: 'Income per person reached about US$4,960 in 2024, keeping Indonesia in the upper-middle-income group. The 2020 dip mirrors the pandemic contraction.',
+    series: [3379, 3571, 3877, 3927, 4175, 3912, 4349, 4784, 4919, 4960],
+  },
+  {
+    id: 'inflation',
+    name: 'Inflation (December, year on year)',
+    unit: '% per year',
+    decimals: 2,
+    source: 'BPS consumer price index, Dec 2024',
+    blurb: 'Prices rose 1.57% over 2024, the lowest December rate in two decades. The 2022 spike followed fuel-price adjustments and global food prices.',
+    series: [3.35, 3.02, 3.61, 3.13, 2.72, 1.68, 1.87, 5.51, 2.61, 1.57],
+  },
+  {
+    id: 'unemployment',
+    name: 'Open unemployment rate',
+    unit: '% of labour force',
+    decimals: 2,
+    source: 'BPS Sakernas, August 2024',
+    blurb: '4.91% of the labour force was unemployed in August 2024, the lowest August reading on record. Youth unemployment remains far higher, near 17% for ages 15–24.',
+    series: [6.18, 5.61, 5.5, 5.34, 5.23, 7.07, 6.49, 5.86, 5.32, 4.91],
+  },
+  {
+    id: 'poverty',
+    name: 'Poverty rate',
+    unit: '% of population',
+    decimals: 2,
+    source: 'BPS Susenas, March 2024',
+    blurb: '9.03% of Indonesians lived below the national poverty line in March 2024, the first single-digit reading since the series began in 1999.',
+    series: [11.22, 10.86, 10.12, 9.66, 9.22, 10.19, 9.71, 9.54, 9.36, 9.03],
+  },
+  {
+    id: 'life-expectancy',
+    name: 'Life expectancy at birth',
+    unit: 'years',
+    decimals: 2,
+    source: 'BPS life tables, 2024',
+    blurb: 'A newborn in 2024 can expect to live 74.15 years. The gap between provinces is wide: Yogyakarta leads near 75.7 years, Papua trails near 67.4.',
+    series: [71.06, 71.2, 71.34, 71.47, 71.61, 71.75, 73.55, 73.8, 74.0, 74.15],
+  },
+  {
+    id: 'gini',
+    name: 'Gini ratio',
+    unit: 'index 0–1',
+    decimals: 3,
+    source: 'BPS Susenas, March 2024',
+    blurb: 'The Gini ratio eased to 0.379 in March 2024, its lowest March reading since 2011, though inequality in cities remains higher than in rural areas.',
+    series: [0.402, 0.394, 0.391, 0.384, 0.38, 0.385, 0.381, 0.384, 0.388, 0.379],
+  },
+];
+
+export const HEADLINES = [
+  { id: 'population', label: 'Population', value: '283.5 million', note: '4th largest in the world', delta: '+0.8% in a year' },
+  { id: 'gdp-growth', label: 'GDP growth', value: '5.03%', note: 'GDP US$1.40 trillion', delta: '2024, real terms' },
+  { id: 'inflation', label: 'Inflation', value: '1.57%', note: 'December 2024, year on year', delta: 'Lowest in two decades' },
+  { id: 'unemployment', label: 'Unemployment', value: '4.91%', note: 'August 2024', delta: 'Lowest August on record' },
+  { id: 'poverty', label: 'Poverty rate', value: '9.03%', note: 'March 2024', delta: 'First single-digit reading' },
+  { id: 'life-expectancy', label: 'Life expectancy', value: '74.15 years', note: 'At birth, 2024', delta: '+3.1 years since 2015' },
+];
+
+// Population by five-year age group, 2024 projection, millions. Male left, female right.
+export const PYRAMID = [
+  { age: '0–4', male: 11.4, female: 10.8 },
+  { age: '5–9', male: 11.6, female: 11.0 },
+  { age: '10–14', male: 11.8, female: 11.2 },
+  { age: '15–19', male: 11.9, female: 11.3 },
+  { age: '20–24', male: 11.7, female: 11.2 },
+  { age: '25–29', male: 11.5, female: 11.1 },
+  { age: '30–34', male: 11.2, female: 10.9 },
+  { age: '35–39', male: 10.6, female: 10.4 },
+  { age: '40–44', male: 9.8, female: 9.7 },
+  { age: '45–49', male: 9.0, female: 9.0 },
+  { age: '50–54', male: 8.1, female: 8.2 },
+  { age: '55–59', male: 7.0, female: 7.2 },
+  { age: '60–64', male: 5.8, female: 6.1 },
+  { age: '65–69', male: 4.6, female: 5.0 },
+  { age: '70–74', male: 3.3, female: 3.8 },
+  { age: '75+', male: 3.4, female: 4.6 },
+];
+
+// GDP by sector of origin, share of 2024 GDP, percent.
+export const SECTORS = [
+  { name: 'Manufacturing', share: 18.98 },
+  { name: 'Wholesale & retail trade', share: 12.91 },
+  { name: 'Agriculture, forestry & fishing', share: 12.61 },
+  { name: 'Construction', share: 9.85 },
+  { name: 'Mining & quarrying', share: 8.5 },
+  { name: 'Transport & storage', share: 6.24 },
+  { name: 'Information & communication', share: 4.4 },
+  { name: 'Financial services', share: 4.25 },
+  { name: 'Public administration', share: 3.2 },
+  { name: 'All other sectors', share: 19.06 },
+];
+
+// 38 provinces: 2024 mid-year population (thousands, rounded), capital, island group.
+export const PROVINCES = [
+  { name: 'West Java', capital: 'Bandung', island: 'Java', pop: 50345 },
+  { name: 'East Java', capital: 'Surabaya', island: 'Java', pop: 41815 },
+  { name: 'Central Java', capital: 'Semarang', island: 'Java', pop: 38081 },
+  { name: 'North Sumatra', capital: 'Medan', island: 'Sumatra', pop: 15651 },
+  { name: 'Banten', capital: 'Serang', island: 'Java', pop: 12543 },
+  { name: 'Jakarta', capital: 'Jakarta', island: 'Java', pop: 10680 },
+  { name: 'South Sulawesi', capital: 'Makassar', island: 'Sulawesi', pop: 9433 },
+  { name: 'Lampung', capital: 'Bandar Lampung', island: 'Sumatra', pop: 9332 },
+  { name: 'South Sumatra', capital: 'Palembang', island: 'Sumatra', pop: 8960 },
+  { name: 'Riau', capital: 'Pekanbaru', island: 'Sumatra', pop: 6844 },
+  { name: 'West Sumatra', capital: 'Padang', island: 'Sumatra', pop: 5846 },
+  { name: 'East Kalimantan', capital: 'Samarinda', island: 'Kalimantan', pop: 4068 },
+  { name: 'Aceh', capital: 'Banda Aceh', island: 'Sumatra', pop: 5443 },
+  { name: 'West Nusa Tenggara', capital: 'Mataram', island: 'Nusa Tenggara', pop: 5601 },
+  { name: 'East Nusa Tenggara', capital: 'Kupang', island: 'Nusa Tenggara', pop: 5796 },
+  { name: 'Bali', capital: 'Denpasar', island: 'Bali', pop: 4445 },
+  { name: 'West Kalimantan', capital: 'Pontianak', island: 'Kalimantan', pop: 5673 },
+  { name: 'South Kalimantan', capital: 'Banjarbaru', island: 'Kalimantan', pop: 4349 },
+  { name: 'North Sulawesi', capital: 'Manado', island: 'Sulawesi', pop: 2688 },
+  { name: 'Central Sulawesi', capital: 'Palu', island: 'Sulawesi', pop: 3116 },
+  { name: 'Southeast Sulawesi', capital: 'Kendari', island: 'Sulawesi', pop: 2722 },
+  { name: 'Jambi', capital: 'Jambi', island: 'Sumatra', pop: 3721 },
+  { name: 'Bengkulu', capital: 'Bengkulu', island: 'Sumatra', pop: 2149 },
+  { name: 'Riau Islands', capital: 'Tanjung Pinang', island: 'Sumatra', pop: 2219 },
+  { name: 'Bangka Belitung', capital: 'Pangkal Pinang', island: 'Sumatra', pop: 1547 },
+  { name: 'Central Kalimantan', capital: 'Palangka Raya', island: 'Kalimantan', pop: 2831 },
+  { name: 'North Kalimantan', capital: 'Tanjung Selor', island: 'Kalimantan', pop: 737 },
+  { name: 'West Sulawesi', capital: 'Mamuju', island: 'Sulawesi', pop: 1469 },
+  { name: 'Gorontalo', capital: 'Gorontalo', island: 'Sulawesi', pop: 1231 },
+  { name: 'Maluku', capital: 'Ambon', island: 'Maluku', pop: 1909 },
+  { name: 'North Maluku', capital: 'Sofifi', island: 'Maluku', pop: 1373 },
+  { name: 'Papua', capital: 'Jayapura', island: 'Papua', pop: 1057 },
+  { name: 'West Papua', capital: 'Manokwari', island: 'Papua', pop: 570 },
+  { name: 'Southwest Papua', capital: 'Sorong', island: 'Papua', pop: 618 },
+  { name: 'South Papua', capital: 'Merauke', island: 'Papua', pop: 536 },
+  { name: 'Central Papua', capital: 'Nabire', island: 'Papua', pop: 1430 },
+  { name: 'Highland Papua', capital: 'Wamena', island: 'Papua', pop: 1467 },
+  { name: 'Yogyakarta', capital: 'Yogyakarta', island: 'Java', pop: 3759 },
+];
+
+export const ISLANDS = ['All islands', 'Java', 'Sumatra', 'Kalimantan', 'Sulawesi', 'Nusa Tenggara', 'Bali', 'Maluku', 'Papua'];
